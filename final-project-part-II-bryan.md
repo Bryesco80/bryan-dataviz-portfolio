@@ -1,4 +1,5 @@
-| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [Bryan's Final Project Pt. 1](final_project_bryan.md) | [Bryan's Final Project Pt.2](final-project-part-II-bryan.md) | [Bryan's Final Project Pt.3](final-project-part-lll-bryan.md) |
+| [Home Page](https://cmustudent.github.io/tswd-portfolio-templates/) | [Critique by Design](critique-by-design.md) | [Bryan's Final Project Pt. 1](final_project_bryan.md) | [Bryan's Final Project Pt.2](final-project-part-II-bryan.md) | [Bryan's Final Project Pt.3](final-project-part-lll-bryan.md) |
+
 # Wireframes / storyboards
 For Part II of my final project, I used the sketches I created in Part I to develop a rough draft of my story in Shorthand. My goal was to create a story that would help a non-technical audience understand the potential dangers of artificial intelligence in the real world. I used Tableau to create four data visualizations using the AIAAIC Repository dataset, focusing on incidents between 2018 and 2025.
 
