@@ -45,9 +45,9 @@ Alcohol consumption trends among eight OECD countries from 2013 to 2023, measure
 
 For my final project, I will be exploring the potential dangers of artificial intelligence using data from the AI, Algorithmic and Automation Incidents and Controversies (AIAAIC) Repository. I plan to analyze incidents involving AI to identify patterns across different sectors, the ethical issues involved, and the types of systems responsible. My goal is to show how AI can negatively impact people and encourage individuals to become more informed about how these technologies are being used.
 
-[Final Project Outline and Initial Sketches](final_project_bryan.md)
+[Final Project Outline and Initial Sketches](final_project_bryan.md) - Part 1
 
-[Final Project Wireframes/Storyboards](final-project-part-II-bryan.md)
+[Final Project Wireframes/Storyboards](final-project-part-II-bryan.md) - Part 2
 
 
 AI wasn't used for this assignment. 
