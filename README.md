@@ -33,9 +33,6 @@ Learning list for this class:
 
 # In-Class Demos
 
-## Assignment: [Visualizing government Debt](visualizing-government-debt)
-For this assignment, make sure you set up and link to a new page.  This page is linking to a new Markdown document called `visualizing-government-debt.md`.  For links to Markdown files in your repository, you can just include the name of the page without the `.md` extension. 
-
 ## Assignment 3&4: [Critique by Design](critique-by-design.md)
 Are The OECD's Biggest Drinking Countries Cutting Back?
 Alcohol consumption trends among eight OECD countries from 2013 to 2023, measure in litres per capita.
