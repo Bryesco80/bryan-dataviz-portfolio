@@ -1,3 +1,4 @@
+| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [Bryan's Final Project Pt. 1](final_project_bryan.md) | [Bryan's Final Project Pt.2](final-project-part-II-bryan.md) | [Bryan's Final Project Pt.3](final-project-part-lll-bryan.md) |
 # The final data story
 Shorthand Storyboard: https://carnegiemellon.shorthandstories.com/dangers-of-artificial-intelligence/index.html
 
