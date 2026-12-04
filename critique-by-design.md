@@ -55,5 +55,5 @@ _Makeover Monday. (2023). 2023 Week 27 dataset. https://makeovermonday.vercel.ap
 _OECD, Alcohol consumption indicator. https://www.oecd.org/en/data/indicators/alcohol-consumption.html_
 
 ## AI acknowledgements
-_AI wasn't used to help me complete this assignment_
+AI wasn't used to help me complete this assignment
 
