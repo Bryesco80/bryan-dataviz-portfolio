@@ -1,4 +1,4 @@
-| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [Bryan's Final Project Pt. 1](final_project_bryan.md) | [Bryan's Final Project Pt.2](final-project-part-II-bryan.md) | [Bryan's Final Project Pt.3](final-project-part-lll-bryan.md) |
+| [Home Page](https://cmustudent.github.io/tswd-portfolio-templates/) | [Critique by Design](critique-by-design.md) | [Bryan's Final Project Pt. 1](final_project_bryan.md) | [Bryan's Final Project Pt.2](final-project-part-II-bryan.md) | [Bryan's Final Project Pt.3](final-project-part-lll-bryan.md) |
 
 # Outline 
 For my final project, I am interested in showing the potential dangers of artificial intelligence in the real world. I plan to use data from the AIAAIC Repository to highlight recent incidents involving AI systems and how they have affected different industries. I will dive deeper into my analysis and focus on specific areas, such as impacted sectors and ethical issues, along with the systems involved.
