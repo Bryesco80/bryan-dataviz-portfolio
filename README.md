@@ -46,7 +46,7 @@ For my final project, I will be exploring the potential dangers of artificial in
 
 [Final Project Wireframes/Storyboards](final-project-part-II-bryan.md) - Part 2
 
-[Final Project Wireframes/Storyboards](final-project-part-lll-bryan.md) - Part 3
+[Final Project Deliverable and Reflections](final-project-part-lll-bryan.md) - Part 3
 
 AI was used to assist with cleaning and grouping the AIAAIC dataset for Part 3. It helped separate classifications and standardize categories so the data could be used more effectively in Tableau.
 
