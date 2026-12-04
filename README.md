@@ -3,11 +3,7 @@
 # Portfolio
 
 ## Critique By Design
-_- Original Visualization_
-_- Critique of Original Visualization_
-_- Sketched Solution_
-_- Tested Solution_
-_- Built Solution_
+_Original Visualization - Critique of Original Visualization - Sketched Solution - Tested Solution - Built Solution_
 ## Bryan's Final Project
 
 ### Final Project Part I
@@ -46,5 +42,6 @@ For my final project, I will be exploring the potential dangers of artificial in
 
 [Final Project Deliverable and Reflections](final-project-part-lll-bryan.md) - Part 3
 
+**AI APPENDIX**
 AI was used to assist with cleaning and grouping the AIAAIC dataset for Part 3. It helped separate classifications and standardize categories so the data could be used more effectively in Tableau.
 
