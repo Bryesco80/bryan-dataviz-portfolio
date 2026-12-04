@@ -1,5 +1,4 @@
-| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
-
+| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [Bryan's Final Project Pt. 1](final_project_bryan.md) | [Bryan's Final Project Pt.2](final-project-part-II-bryan.md) | [Bryan's Final Project Pt.3](final-project-part-lll-bryan.md) |
 # Are The OECD's Biggest Drinking Countries Cutting Back?
 _Thought Process:_ 
 
