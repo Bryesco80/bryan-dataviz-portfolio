@@ -2,8 +2,6 @@
 
 # Portfolio
 
-## Visualizing Government Debt
-
 ## Critique By Design
 _- Original Visualization_
 _- Critique of Original Visualization_
