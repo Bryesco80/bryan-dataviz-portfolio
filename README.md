@@ -13,10 +13,11 @@ _- Built Solution_
 ## Bryan's Final Project
 
 ## Final Project Part I
-
+Project Proposal - Data Description - Story Outline - Initial Sketches
 ## Final Project Part II
-
-## Final Project Part II
+Wireframes and Storyboards - User Research - Interview Findings - Planned Improvements
+## Final Project Part III
+Final Shorthand Story - Updated Visualizations - Design Decisions - Final Reflections
 
 # About me
 Hi! My name is Bryan and I am a current graduate student in the MSISPM program. My time at CMU has been filled with a lot learning focused on cybersecurity and business topics. I am deeply passionate about both topics. I have a goal of being in a position that is at the intersection of technology and business. I have previously worked as a Technical Project Management intern with a focus on infrastructure and cybersecurity. During this period, I led technical projects, tracked employee bandwidth, documented project progress, and presented to C-level executives, while also working on the Identity and Access Management team. Within the IAM team, I executed and validated 85,000+ automated security remediations across the companies' environment. My time as an intern was keen for my growth and helped me learn a lot. 
@@ -45,6 +46,7 @@ For my final project, I will be exploring the potential dangers of artificial in
 
 [Final Project Wireframes/Storyboards](final-project-part-II-bryan.md) - Part 2
 
+[Final Project Wireframes/Storyboards](final-project-part-lll-bryan.md) - Part 3
 
-AI wasn't used for this assignment. 
+AI was used to assist with cleaning and grouping the AIAAIC dataset for Part 3. It helped separate classifications and standardize categories so the data could be used more effectively in Tableau.
 
