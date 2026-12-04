@@ -12,11 +12,11 @@ _- Tested Solution_
 _- Built Solution_
 ## Bryan's Final Project
 
-## Final Project Part I
+### Final Project Part I
 Project Proposal - Data Description - Story Outline - Initial Sketches
-## Final Project Part II
+### Final Project Part II
 Wireframes and Storyboards - User Research - Interview Findings - Planned Improvements
-## Final Project Part III
+### Final Project Part III
 Final Shorthand Story - Updated Visualizations - Design Decisions - Final Reflections
 
 # About me
